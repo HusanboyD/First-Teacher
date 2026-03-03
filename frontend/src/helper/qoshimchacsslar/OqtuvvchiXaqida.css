@@ -1,0 +1,75 @@
+.oqtuvvchi-container {
+  background-color: #111;
+  position: relative;
+
+}
+
+.admin-button {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+.oqtuvvchi-title {
+  font-size: 28px;
+}
+
+.oqtuvvchi-text {
+  font-size: 18px;
+}
+
+.info-label {
+  font-size: 16px;
+  min-width: 100px;
+}
+
+.info-value {
+  font-size: 16px;
+}
+
+.info-container {
+  background-color: #111;
+  border: 1px solid white;
+  border-radius: 15px;
+}
+
+/* ==================== */
+/* Mobile uchun style */
+/* ==================== */
+@media (max-width: 600px) {
+  .oqtuvvchi-title {
+    font-size: 20px !important;
+  }
+
+  .oqtuvvchi-text {
+    font-size: 14px !important;
+  }
+
+  .info-label {
+    font-size: 12px !important;
+  }
+
+  .info-value {
+    font-size: 13px !important;
+  }
+
+  .admin-button {
+    font-size: 22px;
+    top: 10px;
+    left: 10px;
+  }
+
+  .info-container {
+    padding: 2rem 1rem !important;
+    width: 95% !important;
+  }
+  .iture{
+    width: 90%;
+    margin: 0 auto;
+  }
+}

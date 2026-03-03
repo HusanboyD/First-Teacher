@@ -1,0 +1,383 @@
+.rect-container {
+  margin-top: 100px;
+  width: 100%;
+  height: 160vh !important;
+  position: relative;
+  background: #f0f0f0;
+  overflow: hidden; /* o‘quvchilar tashqariga chiqmasin */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  will-change: transform;
+}
+
+/* Harakatlanayotgan o‘quvchilar */
+.rect-image {
+  width: 110px;
+  height: 180px;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 1;
+  margin-top: 20px;
+  margin-left: 0px;
+
+}
+
+/* O‘quvchi rasmi (orqada) */
+.student-img {
+  width: 80px;
+  height: 120px;
+  object-fit: cover;
+  display: block;
+  border-radius: 4px;
+  z-index: 1;
+  position: relative;
+  
+ 
+  
+}
+
+/* Ramka rasmi (ustida) */
+.frame-img {
+  width: 114px;
+  height: 180px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Markazdagi kasblar */
+.center-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 5px;
+  width: 70%;
+  max-width: 70%;
+  padding: 8px;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #FFB606;
+  background: white;
+  z-index: 3;
+ 
+}
+
+/* Kasb rasmi */
+.kasb-image {
+  width: 140px;
+  height: 160px;
+  object-fit: cover;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+  will-change: transform;
+}
+
+/* Medallar joylashuvi */
+.medal-container {
+  position: absolute;
+  top: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  z-index: 5;
+  transform: translateY(-50%); /* faqat umumiy joylashuv */
+}
+
+.medal-container.left {
+  left: 0;
+  transform: translate(-110%, -50%); /* ikkita transform birlashtirilgan */
+}
+
+.medal-container.right {
+  right: 0;
+  transform: translate(110%, -50%); /* ikkita transform birlashtirilgan */
+}
+
+.medal img {
+  width: 35px;
+  height: 45px;
+  object-fit: contain;
+ 
+}
+@keyframes rotateMedal {
+  0% {
+    transform: rotateY(0deg);
+  }
+  100% {
+    transform: rotateY(360deg);
+  }
+}
+
+.rotate-animation {
+  animation: rotateMedal 1s ease-in-out;
+}
+.medal-container {
+  position: absolute;
+  width: 50px;
+  height: 160px; /* ko‘rinadigan oynasi */
+  overflow: hidden;
+}
+
+.medal-slider {
+  display: flex;
+  flex-direction: column;
+}
+
+.medal-slider.scrolling {
+  animation: scrollMedals 12s linear infinite;
+}
+
+@keyframes scrollMedals {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+.medal-container.left {
+  left: -44px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.medal-container.right {
+  right: -44px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.medal {
+  margin: 5px 0;
+  display: flex;
+  justify-content: center;
+}
+/* Mobil qurilmalar uchun maxsus style */
+@media (max-width: 768px) {
+  /* 📦 Umumiy konteyner */
+  .rect-container {
+    position: relative;
+    width: 100%;
+    height: 160vh !important;
+    margin-top: 100px;
+    background: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    box-sizing: border-box;
+    padding: 0 !important;
+    will-change: transform;
+  }
+
+  /* 🔄 Harakatlanuvchi o‘quvchi bloki */
+  .rect-image {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 !important;
+    padding: 0 !important;
+    pointer-events: none;
+    overflow: visible !important;
+    z-index: 2; /* orbitdagi o‘quvchi (ramka + rasm) */
+  }
+
+  /* 🧒 O‘quvchi rasmi */
+  .student-img {
+    position: absolute;
+    top: 50px !important;
+    left: 27px !important;
+    width: 55px;
+    height: 85px;
+    border-radius: 6px;
+    z-index: 1;
+  }
+
+  /* 🖼 Ramka */
+  .frame-img {
+    position: relative;
+    width: 80px;
+    height: 110px;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  /* 🏅 Medal konteyner */
+  .medal-container {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 60px;
+    gap: 6px;
+    overflow: visible !important;
+    z-index: 5 !important; /* 🔥 medallar eng yuqorida */
+    margin-top: 20px;
+  }
+
+  .medal-container.left {
+    left: -25px !important;
+  }
+
+  .medal-container.right {
+    right: -25px !important;
+  }
+
+  .medal-container .medal img {
+    width: 25px;
+    height: 25px;
+    margin: 1px 0;
+  }
+
+  /* 💼 Markazdagi kasb rasmlari */
+  .center-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3; /* 🔥 kasblar o‘quvchidan yuqori, lekin medal pastida */
+    background: transparent !important;
+    border: none !important;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2px;
+    row-gap: 4px;
+    justify-items: center;
+    align-items: center;
+    padding: 0 !important;
+    margin: 0 auto !important;
+    width: auto;
+    max-width: 150px;
+  }
+
+  /* 💼 Kasb rasmlari */
+  .kasb-image {
+    width: 60px;
+    height: 82px;
+    border-radius: 6px;
+    object-fit: cover;
+    margin: 0 !important;
+    box-shadow: none !important;
+  }
+
+}
+
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-content {
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+  text-align: center;
+}
+
+.modal-image {
+  max-width: 100%;
+  max-height: 80vh;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.4);
+}
+
+.close-btn {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: #ff4444;
+  border: none;
+  color: white;
+  font-size: 20px;
+  padding: 5px 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.modal-medals {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.modal-medal {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+/* 🔹 O‘quvchi rasmiga bosishni to‘sib qo‘ymasin */
+.frame-img,
+.medal-container {
+  pointer-events: none;
+}
+
+/* 🔹 Lekin asosiy o‘quvchi bloki bosilishi kerak */
+.rect-image {
+  pointer-events: auto;
+  cursor: pointer;
+}
+.modal-student-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-height: 90vh;
+  overflow-y: auto;
+  text-align: center;
+}
+
+.modal-student-img-container {
+  width: 60%;
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+
+.modal-student-img {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(255,255,255,0.4);
+  object-fit: contain;
+}
+
+.modal-student-medals {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.modal-medal-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  font-size: 14px;
+}
+
+.modal-medal-item img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 6px;
+  margin-bottom: 5px;
+}

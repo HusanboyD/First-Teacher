@@ -1,0 +1,590 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* Navbar balandligi */
+/* Navbar balandligi */
+.custom-navbar {
+  height: 12vh;
+}
+
+/* Logo o'lchami aniq 10vh */
+.logo-img {
+  height: 10vh;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Linklar oq rangda va hover effekti */
+.navbar .nav-link {
+  color: white !important;
+  position: relative;
+  padding-bottom: 5px;
+  transition: all 0.7s ease;
+  font-weight: 500;
+    padding-bottom: 18px; /* Pastga masofa (chiziqdan ajratish) */
+}
+
+/* Chiziqlar */
+.navbar .nav-link::before,
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0%;
+  height: 2px;
+  background-color: #FFB606;
+  transition: width 0.3s ease;
+}
+
+/* Yuqori chiziq pastdan 2px tepada */
+.navbar .nav-link::before {
+  bottom: 4px; /* yoki 5px - sozlab ko‘ring */
+}
+
+/* Pastki chiziq eng pastda */
+.navbar .nav-link::after {
+  bottom: 0;
+}
+
+/* Hover holatida ikkala chiziq ko‘rinadi, yozuv rangi o‘zgaradi */
+.navbar .nav-link:hover::before,
+.navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar .nav-link:hover {
+  color: #FFB606 !important;
+}
+.textgold{
+color: #FFB606;
+}
+/* Rasm uchun object-fit cover, agar Bootstrap 5.3+ bo'lmasa */
+.object-fit-cover {
+  object-fit: cover;
+}
+
+/* Max width cheklov, optional */
+.home-text {
+  max-width: 600px;
+}
+
+/* Tugma uchun Bootstrap asosida custom styling */
+:root {
+  --gold-crayola: #FFB606;
+  --black: #000;
+  --dark: #00000089;
+  --white: #fff;
+  --smoky-black-1: #0a0a0a;
+  --radius-circle: 1px;
+  --fontSize-label-2: 16px;
+  --weight-bold: 700;
+  --letterSpacing-5: 1px;
+  --transition-1: 0.3s ease;
+  --transition-2: 0.4s ease-in-out;
+}
+
+.btn {
+  position: relative;
+  font-size: var(--fontSize-label-2);
+  font-weight: var(--weight-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--letterSpacing-5);
+  padding: 12px 45px;
+  border: 1px solid var(--gold-crayola);
+  color: var(--black);
+  overflow: hidden;
+  max-width: max-content;
+  z-index: 1;
+  background-color: var(--gold-crayola);
+  cursor: pointer;
+}
+
+.btn::before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200%;
+  height: 200%;
+  border-radius: 0 !important;
+
+  background-color: var( --dark);
+  transition: var(--transition-2);
+  z-index: -1;
+
+
+}
+
+.btn .text {
+  transition: var(--transition-1);
+  display: inline-block;
+}
+
+.btn .text-2 {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: max-content;
+  color: var(--white);
+}
+
+.btn:is(:hover, :focus-visible)::before {
+  bottom: -50%;
+}
+
+.btn:is(:hover, :focus-visible) .text-1 {
+  transform: translateY(-40px);
+}
+
+.btn:is(:hover, :focus-visible) .text-2 {
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.bg-blacke {
+  background-color: #30292990;
+}
+.ps-10{
+  padding-left: 8%;
+}
+.btn{
+  border-radius: 0;
+}
+.custom-section {
+  background-color: rgba(0, 0, 0, 0.4);
+  transition: background-color 0.3s ease;
+  height: 120px;
+}
+
+.custom-section:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+@keyframes fadeLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeRightRotate {
+  0% {
+    opacity: 0;
+    transform: translateX(100px) rotate(260deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) rotate(0deg);
+  }
+}
+
+.fade-left {
+  animation: fadeLeft 1s ease forwards;
+}
+
+.fade-right-rotate {
+  animation: fadeRightRotate 1s ease forwards;
+}
+/* Scroll ko‘rinmasin defaultda, faqat zarur bo‘lganda ko‘rinsin */
+.scroll-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scroll-container::-webkit-scrollbar-thumb {
+  background-color: rgba(212, 204, 204, 0.273); /* Scroll tugmasi – yarim shaffof */
+  border-radius: 4px;
+}
+
+.scroll-container::-webkit-scrollbar-track {
+  background-color: transparent; /* Track (fon) shaffof */
+}
+
+
+.overlay-text {
+  position: absolute;
+  bottom: 3%;
+  left: 0;
+  width: 100%;
+  color: #fff;
+  padding: 10px 15px;
+  transition: all 0.3s ease;
+  width: 90%;
+  margin-left: 5%;
+}
+.overlay-text:hover{
+   bottom: 6%;
+}
+.overlay-title,
+.overlay-desc {
+  margin: 0;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Hover effekt */
+.card:hover .overlay-title {
+  transform: scale(1.05);
+  color: #ffe600;
+  cursor: pointer;
+
+}
+
+.card:hover .overlay-desc {
+  transform: scale(1.03);
+  color: #ffffff;
+ 
+}
+.w-90{
+width: 90%;
+margin: auto;
+}
+.tadbir-title {
+font-family:monospace ;
+}
+.yoqchegare{
+  border-radius: 0;
+}
+.fan-item a {
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.fan-item a:hover {
+  color: #FFB606 !important;
+}
+
+@keyframes rotate {
+
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}
+
+.rotating {
+  animation: rotate 1s linear;
+}
+
+.rotating-letter {
+  display: inline-block;
+  animation: rotate 1s linear;
+}
+
+.rect-container {
+  position: relative;
+  width: 80vw;
+  height: 70vh;
+  border: 2px dashed #999;
+  margin: 20px 0;
+}
+
+.rect-image {
+  position: absolute;
+  width: 100px;
+  height: 150px;
+  object-fit: cover;
+  will-change: transform;
+  transition: transform 0.05s linear;
+  border-radius: 8px;
+}
+
+.center-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 80px);
+  gap: 10px;
+  justify-content: center;
+  align-content: center;
+  max-width: 90%;
+}
+
+.kasb-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+}
+.navbar .nav-link {
+  position: relative;
+  display: inline-block;
+  color: white !important;
+  padding: 12px 18px !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  z-index: 1;
+ 
+}
+
+/* Umumiy stil */
+.navbar .nav-link span[class^="line-"] {
+  position: absolute;
+  background-color: #FFB606;
+  transition: all 0.4s ease;
+  z-index: -1;
+}
+
+/* Yuqori chiziqlar */
+.line-top {
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+}
+.line-top2 {
+  top: 4px;
+  left: 0;
+  height: 2px;
+  width: 0;
+}
+
+/* Pastki chiziqlar */
+.line-bottom {
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+}
+.line-bottom2 {
+  bottom: 4px;
+  left: 0;
+  height: 2px;
+  width: 0;
+}
+
+/* Chap taraf chiziqlar */
+.line-left {
+  top: 0;
+  left: 0;
+  width: 2px;
+  height: 0;
+}
+.line-left2 {
+  top: 0;
+  left: 4px;
+  width: 2px;
+  height: 0;
+}
+
+/* O‘ng taraf chiziqlar */
+.line-right {
+  top: 0;
+  right: 0;
+  width: 2px;
+  height: 0;
+}
+.line-right2 {
+  top: 0;
+  right: 4px;
+  width: 2px;
+  height: 0;
+}
+
+/* Hover effekti */
+.navbar .nav-link:hover .line-top
+ {
+  width: 100%;
+}
+
+.navbar .nav-link:hover .line-left,
+
+.navbar .nav-link:hover .line-right
+ {
+  height: 100%;
+}
+
+.navbar .nav-link:hover .line-top2
+ {
+  width: 93.5%;            
+  margin-left: 3%;
+}
+.double-border-link:hover .line-bottom {
+  width: 100%;
+}
+
+.double-border-link:hover .line-bottom2 {
+  width: 93%;
+  left: 3.5%; /* markazga joylashtirish uchun */
+}
+
+
+.navbar .nav-link:hover .line-left2,
+
+.navbar .nav-link:hover .line-right2 {
+  height: 82%;
+  margin-top: 3%;
+}
+
+/* Rang o‘zgarishi */
+.navbar .nav-link:hover {
+  color: #FFB606 !important;
+}
+.kasb-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #FFD700 !important;
+  padding-left: 8px;
+  transition: all 0.2s ease-in-out;
+  border-radius: 5px;
+}
+.vh-35{
+  height: 35vh;
+}
+.kichikbtn {
+  padding: 12px 16px;      /* tugma ichidagi bo‘shliq */
+  font-size: 1rem;     /* matnni kichraytirish */
+  border-radius: 6px;    /* yumaloqlik */
+  line-height: 1.2;      /* balandlikni moslash */
+}
+.rect-container {
+  position: relative;
+  width: 100%;
+  height: 140vh !important; /* avval 100vh edi */
+  padding: 0 60px; /* chap va o‘ngdan joy qoldirildi */
+  box-sizing: border-box;
+}
+
+/* Medal mushak otilish effekti yanada kuchliroq */
+@keyframes medalPowerBounce {
+  0% { transform: scale(0); opacity: 0; }
+  25% { transform: scale(1.3) rotate(-20deg); opacity: 1; }
+  50% { transform: scale(1.1) rotate(15deg); }
+  75% { transform: scale(1.2) rotate(-10deg) translateY(-20px); }
+  100% { transform: scale(1.3) rotate(0deg) translateY(-10px); }
+}
+
+.medal-power-bounce {
+  animation: medalPowerBounce 1s ease-out forwards;
+}
+.fade-in {
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.fade-in.show {
+  opacity: 1;
+}
+.mt-20{
+  margin-top: 20vh;
+}
+.mt-12{
+  margin-top: 12vh;
+}
+/* Mobil menyu chiqishi */
+/* Mobil menyu yopiq holatda */
+.mobile-menu {
+  position: absolute;
+  top: 70px; /* navbar balandligiga qarab moslang */
+  left: 0;
+  width: 100%;
+  background: #000; /* qora fon */
+  transform: translateY(-100%);
+  transition: transform 0.4s ease-in-out;
+  z-index: 999;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Ochilganda animatsiya bilan chiqadi */
+.mobile-menu.active {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Har bir item butun qatorni egallasin */
+.mobile-menu li {
+  width: 100%;
+  text-align: center;
+  transition: background 0.3s ease-in-out;
+}
+
+/* Hover effekti */
+.mobile-menu li:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Linklar ko‘rinishi */
+.mobile-menu .nav-link {
+  display: block;
+  width: 100%;
+  color: #fff !important;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+/* Mobil uchun moslashuv */
+@media (max-width: 768px) {
+  .tadbir-title {
+    font-size: 1.5rem; /* h1 kichraydi */
+  }
+
+  .tadbir-subtitle {
+    font-size: 0.9rem; /* p kichraydi */
+  }
+
+  .card-img-top {
+    height: 250px !important; /* mobil uchun balandlik kamaytiriladi */
+  }
+
+  /* Overlay textni kichraytirish */
+  .overlay-title {
+    font-size: 0.8rem;   /* sarlavha kichikroq */
+  }
+
+  .overlay-desc {
+    font-size: 0.6rem; /* oddiy text kichikroq */
+  }
+
+}
+.hui{
+  height: 20vh !important;
+}
+.footer {
+  display: block;
+  width: 100%;
+  margin-top: auto; /* Footer’ni pastga suradi */
+}
+

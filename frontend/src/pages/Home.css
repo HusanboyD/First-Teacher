@@ -1,0 +1,72 @@
+/* 🔽 MOBILE VIEW (max-width: 768px) */
+@media (max-width: 768px) {
+
+  /* --- Matn qismi --- */
+  #home .position-absolute.top-50.start-0 {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+    text-align: center;
+    padding: 120px 15px 20px; /* navbar ostiga joy qoldirish */
+ 
+  }
+
+  #home .position-absolute.top-50.start-0 p {
+    font-size: 1rem !important;
+  }
+
+  #home .position-absolute.top-50.start-0 h1 {
+    font-size: 1.4rem !important;
+  }
+
+  #home .position-absolute.top-50.start-0 .btn {
+    font-size: 0.85rem !important;
+    padding: 5px 12px !important;
+  }
+
+  /* --- Uchtalik bo‘lim --- */
+  #home .position-absolute.bottom-0.start-50 {
+    position: relative !important;
+    bottom: auto !important;
+    left: auto !important;
+    transform: none !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 12px;
+    margin: 15px auto;
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  .custom-section {
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center;
+    width: 90% !important;
+    max-width: 280px; /* yanada kichiklashtirdik */
+    margin: 0 auto;
+    padding: 8px !important;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.35); /* orqa fon shaffofligi */
+  }
+
+  .custom-section img {
+    width: 50px !important; /* rasmlarni kichaytirildi */
+    height: auto !important;
+    margin-bottom: 6px;
+  }
+
+  .custom-section h1 {
+    font-size: 1rem !important; /* yozuvlarni kichaytirildi */
+    margin-bottom: 4px;
+  }
+
+  .custom-section a {
+    font-size: 0.85rem !important;
+    padding: 4px 10px !important;
+    margin-top: 4px;
+    display: inline-block;
+  }
+}

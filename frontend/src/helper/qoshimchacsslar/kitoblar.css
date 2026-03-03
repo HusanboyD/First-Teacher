@@ -1,0 +1,25 @@
+@media only screen and (max-width: 768px) {
+.raze{
+    font-size: 12px !important;
+    padding: 6px;
+    margin-left: 2%;
+}
+.ongas{
+    margin-left: 15%;
+    margin-right: 0px;
+    font-size: 10px;
+    margin-top: 10px;
+    width: 10px;
+   padding: 0 !important;
+   background-color: transparent !important;
+}
+.ozito{
+        margin-left: 2%;
+        font-size: 14px !important;
+        
+}
+.ozitot{
+        margin-left: 2%;
+
+}
+}

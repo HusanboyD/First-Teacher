@@ -1,0 +1,166 @@
+/* ======= MOBILE RESPONSIVE (max-width: 768px) ======= */
+@media (max-width: 768px) {
+
+  .row.h-100 {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    height: 100vh !important;
+    overflow: hidden !important;
+  }
+
+  .col-md-2 {
+    width: 33% !important;
+    height: 100vh !important;
+    overflow-y: auto !important;
+    background-color: #0d6efd !important;
+    padding: 8px !important;
+    font-size: 12px !important;
+  }
+
+  .col-md-10 {
+    width: 67% !important;
+    height: 100vh !important;
+    overflow-y: auto !important;
+    padding: 8px !important;
+    position: relative !important;
+    background-color: #f8f9fa !important;
+  }
+
+  .col-md-10 .d-flex.justify-content-between.align-items-center.mb-4 {
+    position: relative !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+
+  .col-md-10 img[alt="Ota va qiz"] {
+    position: absolute !important;
+    top: 5px !important;
+    right: 5px !important;
+    width: 120px !important;
+    height: auto !important;
+    z-index: 2 !important;
+  }
+
+  .col-md-10 img[alt="Ona va bola"] {
+    position: absolute !important;
+    bottom: 5px !important;
+    left: 5px !important;
+    width: 120px !important;
+    height: auto !important;
+    z-index: 2 !important;
+  }
+
+  .col-md-10 .text-center.px-4 {
+    position: relative !important;
+    border-radius: 10px;
+    padding: 10px !important;
+    width: 90% !important;
+    z-index: 3 !important;
+  }
+
+  .col-md-10 .text-center.px-4 h1 {
+    font-size: 18px !important;
+  }
+
+  .col-md-10 .text-center.px-4 p {
+    font-size: 12px !important;
+    margin-bottom: 0 !important;
+  }
+
+  .col-md-6 {
+    width: 100% !important;
+  }
+
+  .card-body h5 {
+    font-size: 16px !important;
+    color: #000 !important;
+    font-weight: 600 !important;
+    margin-bottom: 6px !important;
+  }
+
+  .d-flex.gap-2.mb-2 {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+  }
+
+  .btn.btn-sm {
+    font-size: 12px !important;
+    padding: 3px 6px !important;
+    margin-bottom: 5px !important;
+  }
+
+  /* ===== Medal joylashuvi ===== */
+  .d-flex.flex-wrap.mt-1 {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    margin-top: 8px !important;
+  }
+
+  .d-flex.flex-wrap.mt-1 > div {
+    text-align: center !important;
+    padding: 4px 0 !important;
+  }
+
+  /* 1-chi medal yuqorida w-100 */
+  .d-flex.flex-wrap.mt-1 > div:nth-child(1) {
+    width: 100% !important;
+    display: block !important;
+    text-align: center !important;
+  }
+
+  /* 2-chi va 3-chi medal pastda yonma-yon */
+  .d-flex.flex-wrap.mt-1 > div:nth-child(2),
+  .d-flex.flex-wrap.mt-1 > div:nth-child(3) {
+    width: 48% !important;
+    display: inline-block !important;
+  }
+
+  .d-flex.flex-wrap.mt-1 img {
+    width: 40px !important;
+    height: 40px !important;
+    object-fit: contain !important;
+    margin: 0 auto !important;
+    display: block !important;
+  }
+
+  .small {
+    font-size: 9px !important;
+    text-align: center !important;
+    color: #ffb606 !important;
+    line-height: 1.1 !important;
+  }
+
+  h4.fw-bold {
+    font-size: 18px !important;
+    text-align: center !important;
+  }
+
+  p {
+    font-size: 12px !important;
+  }
+
+  .card.mb-3.shadow-sm {
+    margin-bottom: 12px !important;
+  }
+
+  .container-fluid.vh-100.mt-5 {
+    height: auto !important;
+    margin-top: 0 !important;
+  }
+    /* Sidebar buttonlarini kichraytirish */
+.col-md-2 .btn span {
+  font-size: 10px !important;
+}
+.struy{
+    font-size: 14px;
+}
+.sitir{
+   font-size: 16px !important;  
+}
+.mobi{
+    font-size: 18px !important;
+}
+}
